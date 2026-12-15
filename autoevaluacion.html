@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Autoevaluación | Navega Seguro</title>
+<meta name="description" content="Sitio educativo sobre delitos informáticos en Ecuador para estudiantes de 3ro de Bachillerato.">
+<link rel="icon" href="assets/img/hero.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Plus+Jakarta+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div id="cabecera"></div>
+<main id="contenido">
+<section class="cabecera-pag"><div class="wrap"><h1>Autoevaluación</h1><p>12 preguntas, una por pantalla. Al final recibirás tu nota sobre 10 y recomendaciones.</p></div></section>
+
+<section class="seccion"><div class="wrap" style="max-width:780px">
+  <div id="zona-eval">
+    <p id="cont-eval" class="fuente"></p>
+    <div class="progreso"><div id="barra-eval"></div></div>
+    <div class="caja"><div id="pregunta"></div>
+      <div style="display:flex;justify-content:space-between;gap:1rem;margin-top:1rem">
+        <button class="btn sec" id="ant">Atrás</button><button class="btn" id="sig">Siguiente</button></div></div>
+  </div>
+  <div id="zona-resultado" hidden></div>
+</div></section>
+</main>
+<div id="pie"></div>
+<script src="js/main.js"></script>
+<script src="js/evaluacion.js"></script>
+</body>
+</html>

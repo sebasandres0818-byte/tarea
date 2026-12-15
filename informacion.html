@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Información | Navega Seguro</title>
+<meta name="description" content="Sitio educativo sobre delitos informáticos en Ecuador para estudiantes de 3ro de Bachillerato.">
+<link rel="icon" href="assets/img/hero.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Plus+Jakarta+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div id="cabecera"></div>
+<main id="contenido">
+<section class="cabecera-pag"><div class="wrap"><h1>Información</h1><p>Conceptos, riesgos y responsabilidad digital explicados con ejemplos del día a día.</p></div></section>
+
+<section class="seccion"><div class="wrap" data-pestanas>
+  <div class="pestanas" role="tablist" aria-label="Temas de información">
+    <button role="tab" aria-selected="true" data-panel="p1">¿Qué son?</button>
+    <button role="tab" aria-selected="false" data-panel="p2">Evolución</button>
+    <button role="tab" aria-selected="false" data-panel="p3">Jóvenes expuestos</button>
+    <button role="tab" aria-selected="false" data-panel="p4">Riesgos</button>
+    <button role="tab" aria-selected="false" data-panel="p5">Consecuencias</button>
+    <button role="tab" aria-selected="false" data-panel="p6">Responsabilidad</button>
+  </div>
+
+  <div class="panel" id="p1">
+    <h2>¿Qué son los delitos informáticos?</h2>
+    <p>Son conductas que la ley penal sanciona y que se cometen <strong>usando medios digitales</strong> (celular, redes sociales, correo) o <strong>atacando sistemas, cuentas o datos</strong>. En Ecuador se encuentran principalmente en el Código Orgánico Integral Penal (COIP), vigente desde 2014.</p>
+    <div class="dos-col">
+      <div><h3>Ejemplo cotidiano</h3><p>Un compañero usa la contraseña de otro para entrar a su correo «solo para mirar». Aunque no cambie nada, entrar sin permiso ya es un problema legal.</p></div>
+      <div class="aviso"><strong>Dato importante</strong>No todo mal comportamiento en línea es un delito; algunas conductas son faltas escolares o generan responsabilidad civil. Más detalle en <a href="marco-legal.html">Marco legal</a>.</div>
+    </div>
+    <button class="btn sec peq" data-modal="m-definicion">Más sobre la palabra «informático»</button>
+  </div>
+
+  <div class="panel" id="p2" hidden>
+    <h2>¿Cómo han evolucionado los delitos digitales?</h2>
+    <p>Al principio eran ataques a computadoras de empresas. Hoy el blanco principal son las personas: sus cuentas, su dinero y su intimidad, sobre todo en redes sociales y apps de mensajería.</p>
+    <p>En Ecuador, el concepto de delitos informáticos aparece con la Ley de Comercio Electrónico, Firmas Electrónicas y Mensajes de Datos (2002) y luego se amplía con el COIP. Un especialista citado por Diario Expreso opina que la ley no siempre ha avanzado al ritmo del crimen digital.</p>
+    <p class="fuente">Fuente: Diario Expreso, «Ciberdelincuencia avanza en Ecuador…».</p>
+  </div>
+
+  <div class="panel" id="p3" hidden>
+    <h2>¿Por qué los jóvenes pueden estar expuestos?</h2>
+    <ul class="lista-check">
+      <li>Pasan muchas horas conectados y comparten información con facilidad.</li>
+      <li>Confían en perfiles que no conocen en persona.</li>
+      <li>Les atraen ofertas, premios y retos virales.</li>
+      <li>A veces no saben que ciertas bromas o reenvíos pueden tener consecuencias legales.</li>
+    </ul>
+    <div class="aviso bien"><strong>Consejo</strong>Antes de compartir, preguntarte «¿esto podría dañar a alguien o a mí si lo ve todo el mundo?» evita muchos problemas.</div>
+  </div>
+
+  <div class="panel" id="p4" hidden>
+    <h2>Principales riesgos de internet</h2>
+    <div class="acordeon"><button aria-expanded="false">Engaños y estafas</button><div class="cuerpo" hidden><p>Mensajes falsos, tiendas falsas, premios inexistentes. Buscan tu dinero o tus claves.</p></div></div><div class="acordeon"><button aria-expanded="false">Pérdida de privacidad</button><div class="cuerpo" hidden><p>Fotos, ubicación y datos personales publicados pueden ser usados por terceros.</p></div></div><div class="acordeon"><button aria-expanded="false">Acoso y presión social</button><div class="cuerpo" hidden><p>Burlas, amenazas o chantajes en chats y redes.</p></div></div><div class="acordeon"><button aria-expanded="false">Programas maliciosos</button><div class="cuerpo" hidden><p>Archivos o enlaces que dañan equipos o roban información.</p></div></div>
+  </div>
+
+  <div class="panel" id="p5" hidden>
+    <h2>¿Qué consecuencias pueden tener nuestras acciones digitales?</h2>
+    <div class="tabla-scroll"><table class="tabla"><tr><th>Nivel</th><th>Ejemplo</th></tr>
+      <tr><td>Personal</td><td>Daño emocional a la víctima, pérdida de confianza, huella digital negativa.</td></tr>
+      <tr><td>Escolar</td><td>Sanciones disciplinarias según el código de convivencia de tu institución.</td></tr>
+      <tr><td>Civil</td><td>Posible obligación de reparar el daño causado.</td></tr>
+      <tr><td>Penal</td><td>Penas o medidas socioeducativas si la conducta es un delito. Ver <a href="marco-legal.html">Marco legal</a>.</td></tr></table></div>
+  </div>
+
+  <div class="panel" id="p6" hidden>
+    <h2>¿Por qué es importante la responsabilidad digital?</h2>
+    <p>Porque detrás de cada pantalla hay personas reales. Ser responsable significa cuidar tus datos, respetar los de otros, verificar antes de compartir y pedir ayuda cuando algo no está bien.</p>
+    <p>Sé crítico: pregúntate quién creó un mensaje, qué quiere de ti y qué pasaría si lo compartes.</p>
+    <a class="btn" href="actividades.html">Practicar con actividades</a>
+  </div>
+</div></section>
+
+<dialog id="m-definicion"><h3>«Informático»</h3><p>Se refiere al tratamiento automatizado de información por computadoras, celulares y redes. El COIP habla de «contenido digital» y «sistema informático» para cubrir todos esos dispositivos.</p><button class="btn peq" data-cerrar>Cerrar</button></dialog>
+
+</main>
+<div id="pie"></div>
+<script src="js/main.js"></script>
+</body>
+</html>

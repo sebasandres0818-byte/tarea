@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Actividades | Navega Seguro</title>
+<meta name="description" content="Sitio educativo sobre delitos informáticos en Ecuador para estudiantes de 3ro de Bachillerato.">
+<link rel="icon" href="assets/img/hero.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Plus+Jakarta+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div id="cabecera"></div>
+<main id="contenido">
+<section class="cabecera-pag"><div class="wrap"><h1>Actividades interactivas</h1><p>Practica con situaciones reales. Recibirás respuesta inmediata, explicación y puntaje.</p></div></section>
+
+<section class="seccion"><div class="wrap">
+  <div class="caja"><strong id="txt-global"></strong><div class="progreso"><div id="prog-global"></div></div></div>
+  <div class="tabs-act" role="tablist" style="margin-top:1.2rem">
+    <button role="tab" aria-selected="true" data-panel="pa1">1. Identifica el delito</button>
+    <button role="tab" aria-selected="false" data-panel="pa2">2. ¿Qué harías tú?</button>
+    <button role="tab" aria-selected="false" data-panel="pa3">3. Detecta el phishing</button>
+    <button role="tab" aria-selected="false" data-panel="pa4">4. Verdadero o falso</button>
+    <button role="tab" aria-selected="false" data-panel="pa5">5. Casos prácticos</button>
+  </div>
+  <div class="panel-act caja" id="pa1"><h2>Identifica el delito</h2><p>Lee cada situación y elige qué delito informático representa.</p><div id="act1"></div></div>
+  <div class="panel-act caja" id="pa2" hidden><h2>¿Qué harías tú?</h2><p>Elige la decisión más responsable. Después verás por qué.</p><div id="act2"></div></div>
+  <div class="panel-act caja" id="pa3" hidden><h2>Detecta el phishing</h2><div id="act3"></div></div>
+  <div class="panel-act caja" id="pa4" hidden><h2>Verdadero o falso</h2><p>Decide si cada afirmación es verdadera o falsa.</p><div id="act4"></div></div>
+  <div class="panel-act caja" id="pa5" hidden><h2>Casos prácticos</h2><p>Analiza lo ocurrido y elige la mejor solución.</p><div id="act5"></div></div>
+  <p class="fuente" style="margin-top:1rem">Todas las situaciones son ficticias y se crearon con fines educativos.</p>
+</div></section>
+</main>
+<div id="pie"></div>
+<script src="js/main.js"></script>
+<script src="js/actividades.js"></script>
+</body>
+</html>
